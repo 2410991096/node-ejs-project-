@@ -1,0 +1,852 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* THEME VARIABLES */
+:root {
+  --bg:#0b1220;
+  --text:#cbd5e1;
+  --accent:#38bdf8;
+  --panel:#0b1220;
+  --border:#334155;
+  --border-alt:#475569;
+  --search-bg:#020617;
+  --search-border:#1e293b;
+  --search-placeholder:#64748b;
+  --card-bg:#111827;
+  --card-hover:#1f2937;
+  --learn-box-text:#94a3b8;
+}
+
+:root.light {
+  --bg:#ffffff;
+  --text:#1f2937;
+  --accent:#3b82f6;
+  --panel:#f3f4f6;
+  --border:#d1d5db;
+  --border-alt:#d1d5db;
+  --search-bg:#f3f4f6;
+  --search-border:#d1d5db;
+  --search-placeholder:#6b7280;
+  --card-bg:#ffffff;
+  --card-hover:#e5e7eb;
+  --learn-box-text:#4a5568;
+}
+
+/* ===== TOP NAVBAR ===== */
+.navbar{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  background:var(--panel);
+  padding:14px 26px;
+  color:var(--text);
+}
+
+/* LOGO */
+.logo{
+  font-size:22px;
+  font-weight:700;
+  color:var(--accent);
+}
+.logo span{color:var(--text);margin-left:6px;}
+
+/* MENU */
+.menu{
+  display:flex;
+  gap:24px;
+  list-style:none;
+}
+.menu li{
+  cursor:pointer;
+}
+.menu li:hover{color:var(--text);}
+.menu .active{color:var(--text);font-weight:600;}
+
+/* RIGHT */
+.right{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* BUTTONS */
+.merch{
+  background:transparent;
+  border:1px solid var(--border-alt);
+  color:var(--text);
+  padding:8px 16px;
+  border-radius:999px;
+}
+.login{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+  padding:6px 14px;
+  border-radius:6px;
+}
+.signup{
+  background:var(--accent);
+  border:none;
+  color:var(--text);
+  padding:6px 14px;
+  border-radius:6px;
+}
+.theme{
+  border:1px solid var(--border);
+  padding:6px 8px;
+  border-radius:6px;
+  color:var(--text);
+}
+
+/* SEARCH */
+.search{
+  display:flex;
+  align-items:center;
+  background:var(--search-bg);
+  border:1px solid var(--search-border);
+  border-radius:8px;
+  padding:6px 10px;
+  gap:8px;
+}
+.search input{
+  background:transparent;
+  border:none;
+  color:var(--text);
+  outline:none;
+  width:140px;
+}
+.search span{
+  color:var(--search-placeholder);
+  font-size:12px;
+}
+
+/* ===== SUB NAV ===== */
+.subnav{
+  display:flex;
+  gap:26px;
+  padding:10px 26px 14px;
+  background:var(--panel);
+  color:var(--text);
+  position:relative;
+}
+
+.subnav span{
+  padding:6px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.subnav span:hover{color:var(--text);}
+.subnav .active{
+  background:var(--border);
+  color:var(--text);
+}
+
+/* ===== START LEARNING PANEL ===== */
+.learn-wrapper{position:relative;}
+
+.learn-panel{
+  position:absolute;
+  top:40px;
+  left:0;
+  width:420px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:24px;
+  display:none;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.learn-wrapper:hover .learn-panel{
+  display:block;
+}
+
+.learn-box h2{
+  margin-bottom:8px;
+  color:var(--text);
+}
+.learn-box p{
+  color:var(--learn-box-text);
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.learn-links{
+  display:flex;
+  gap:14px;
+}
+.learn-links div{
+  flex:1;
+  background:var(--card-bg);
+  padding:14px;
+  border-radius:10px;
+  text-align:center;
+  color:var(--text);
+}
+
+/* ===== TUTORIALS PANEL ===== */
+.tutorials-wrapper{position:relative;}
+
+.tutorials-panel{
+  position:absolute;
+  top:40px;
+  left:0;
+  width:520px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:22px;
+  display:none;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.tutorials-wrapper:hover .tutorials-panel{
+  display:block;
+}
+
+.tutorials-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+.tutorials-grid div{
+  background:var(--card-bg);
+  padding:26px 10px;
+  border-radius:10px;
+  text-align:center;
+  color:var(--text);
+  font-size:15px;
+}
+.tutorials-grid div:hover{
+  background:var(--card-hover);
+}
+/* ===== BLOG SECTION ===== */
+.blog-section{
+  padding:40px 26px 80px;
+  background:var(--bg);
+}
+
+.blog-title{
+  text-align:center;
+  color:var(--text);
+  font-size:34px;
+  margin-bottom:28px;
+}
+
+/* GRID */
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+}
+
+/* CARD */
+.blog-card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  transition:.25s;
+}
+.blog-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--border);
+  box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+
+.blog-card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+}
+
+.blog-content{
+  padding:16px;
+}
+
+.blog-content h3{
+  color:var(--text);
+  font-size:17px;
+  margin-bottom:8px;
+}
+
+.blog-content p{
+  color:var(--learn-box-text);
+  font-size:14px;
+  margin-bottom:14px;
+}
+
+.blog-content button{
+  width:100%;
+  background:#e5e7eb;
+  border:none;
+  padding:8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* PAGINATION */
+.pagination{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  margin-top:30px;
+}
+
+.page,
+.next{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  color:var(--text);
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.page.active{
+  background:#e5e7eb;
+  color:#000;
+}
+
+.next{
+  margin-left:8px;
+}
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(4, 280px); /* fixed narrower cards */
+  justify-content:center;
+  gap:26px;
+}
+.blog-card img{
+  width:100%;
+  height:300px;   /* taller image */
+  object-fit:cover;
+}
+.blog-card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  border-radius:0;          /* no curve */
+  overflow:hidden;
+  transition:.25s;
+}
+
+.blog-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--border);
+  box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+
+.blog-card img{
+  width:100%;
+  height:300px;   /* keep your size */
+  object-fit:cover;
+  border-radius:0;  /* no curve */
+}
+body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--panel);
+      padding: 60px 80px 0;
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 60px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-col h3 {
+      color: var(--text);
+      margin-bottom: 18px;
+      font-size: 18px;
+    }
+
+    .footer-col a {
+      display: block;
+      color: var(--learn-box-text);
+      text-decoration: none;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    .footer-col a:hover {
+      color: var(--text);
+    }
+
+    /* Bottom message */
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      padding: 16px 0;
+      font-size: 14px;
+      color: var(--learn-box-text);
+    }
+
+    /* Responsive */
+    @media (max-width: 1000px) {
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+    .navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+}
+
+/* keep navbar fixed without covering content */
+body{
+  padding-top:72px; /* same as navbar height */
+}
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+}
+
+body{
+  padding-top:72px;
+}
+
+.subnav{
+  position:sticky;
+  top:72px;
+  z-index:900;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background: var(--card-bg);
+  margin: 5% auto;
+  padding: 20px;
+  border: 1px solid var(--border);
+  width: 90%;
+  max-width: 600px;
+  border-radius: 8px;
+  color: var(--text);
+  text-align: center;
+}
+
+#modalImage {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.close {
+  color: var(--learn-box-text);
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: var(--text);
+}
+
+#readFullBtn {
+  background: var(--accent);
+  color: var(--text);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#readFullBtn:hover {
+  opacity: 0.8;
+}
+
+#closeModalBtn {
+  background: var(--border);
+  color: var(--text);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#closeModalBtn:hover {
+  background: var(--border-alt);
+}
+
+#modalExtraInfo {
+  text-align: left;
+  margin-top: 20px;
+}
+
+#modalExtraInfo p {
+  margin: 10px 0;
+  color: var(--learn-box-text);
+}
+
+#modalExtraInfo strong {
+  color: var(--text);
+}
+/* remove any default page gap */
+html, body{
+  margin:0;
+  padding:0;
+}
+
+/* fixed navbar */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+}
+
+/* fixed subnav directly under navbar */
+.subnav{
+  position:fixed;
+  top:72px;
+  left:0;
+  width:100%;
+  z-index:999;
+}
+
+/* push content below BOTH bars */
+.blog-section{
+  margin-top:120px;  /* navbar + subnav height */
+}
+
+/* remove title top margin (this was the gap) */
+.blog-title{
+  margin-top:0;
+}
+/* ===== FIXED NAVBAR ===== */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+}
+
+/* ===== FIXED SUBNAV (attached under navbar) ===== */
+.subnav{
+  position:fixed;
+  top:72px;          /* navbar height */
+  left:0;
+  width:100%;
+  height:44px;       /* actual subnav bar height */
+  padding:0 26px;    /* remove vertical padding */
+  display:flex;
+  align-items:center;
+  gap:26px;
+  background:var(--panel);
+  z-index:999;
+}
+
+/* wrappers vertically centered */
+.learn-wrapper,
+.tutorials-wrapper{
+  height:100%;
+  display:flex;
+  align-items:center;
+}
+
+/* ===== PAGE OFFSET BELOW BOTH BARS ===== */
+.blog-section{
+  margin-top:116px;  /* 72 + 44 */
+}
+
+/* remove default gaps */
+html,body{
+  margin:0;
+  padding:0;
+}
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 72px;          /* explicitly set height */
+  display: flex;
+  align-items: center;
+  padding: 0 26px;       /* remove vertical padding */
+  z-index: 1000;
+}
+
+/* Subnav directly under navbar */
+.subnav {
+  position: fixed;
+  top: 72px;             /* exactly navbar height */
+  left: 0;
+  width: 100%;
+  height: 44px;          /* fixed height */
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  background: var(--panel);
+  padding: 0 26px;       /* horizontal only */
+  z-index: 999;
+}
+
+/* Push content below both bars */
+.blog-section {
+  margin-top: 116px;     /* 72 + 44 */
+}
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body{
+  margin:0;
+  padding:0;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:65px;
+  background:var(--panel);
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  padding:0 26px;
+  gap:28px;
+  z-index:1000;
+  border:none;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:700;
+  color:var(--accent);
+}
+.logo span{
+  color:var(--text);
+  margin-left:6px;
+}
+
+.menu{
+  display:flex;
+  gap:24px;
+  list-style:none;
+}
+
+.menu li a{
+  text-decoration:none;
+  color:var(--text);
+  font-weight:500;
+}
+
+.menu li a:hover{
+  color:var(--text);
+}
+
+.menu .active a{
+  color:var(--text);
+  font-weight:600;
+}
+
+.right{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* Buttons */
+.merch{
+  background:transparent;
+  border:1px solid var(--border-alt);
+  color:var(--text);
+  padding:8px 16px;
+  border-radius:999px;
+}
+
+.login{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+  padding:6px 14px;
+  border-radius:6px;
+}
+
+.signup{
+  background:var(--accent);
+  border:none;
+  color:var(--text);
+  padding:6px 14px;
+  border-radius:6px;
+}
+
+.theme{
+  border:1px solid var(--border);
+  padding:6px 8px;
+  border-radius:6px;
+  color:var(--text);
+}
+
+/* Search */
+.search{
+  display:flex;
+  align-items:center;
+  background:var(--search-bg);
+  border:1px solid var(--search-border);
+  border-radius:8px;
+  padding:6px 10px;
+  gap:8px;
+}
+
+.search input{
+  background:transparent;
+  border:none;
+  color:var(--text);
+  outline:none;
+  width:140px;
+}
+
+.search span{
+  color:var(--search-placeholder);
+  font-size:12px;
+}
+
+/* ================= SUBNAV ================= */
+.subnav{
+  position:fixed;
+  top:65px;
+  left:0;
+  width:100%;
+  height:50px;
+  background:var(--panel);
+  display:flex;
+  align-items:center;
+  padding:0 26px;
+  gap:26px;
+  z-index:999;
+  border:none;
+}
+
+.subnav span{
+  padding:6px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  color:var(--text);
+}
+
+.subnav span:hover{
+  color:var(--text);
+}
+
+.subnav .active{
+  background:var(--border);
+  color:var(--text);
+}
+
+/* Dropdown */
+.learn-wrapper,
+.tutorials-wrapper{
+  position:relative;
+  height:100%;
+  display:flex;
+  align-items:center;
+}
+
+.learn-panel,
+.tutorials-panel{
+  position:absolute;
+  top:50px;
+  left:0;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:22px;
+  display:none;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+  z-index:2000;
+}
+
+.learn-panel{ width:420px; }
+.tutorials-panel{ width:520px; }
+
+.learn-wrapper:hover .learn-panel,
+.tutorials-wrapper:hover .tutorials-panel{
+  display:block;
+}
+
+/* ================= PAGE OFFSET ================= */
+.blog-section{
+  margin-top:115px; /* 65 + 50 */
+  padding:40px 26px 80px;
+}.learn-links{
+  display:flex;
+  gap:14px;
+}
+
+.learn-links div{
+  flex:1;
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:14px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.learn-links div a{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:500;
+}

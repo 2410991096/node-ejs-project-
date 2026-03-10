@@ -1,0 +1,30 @@
+[
+  {
+    "username": "testuser",
+    "phone": "9876543210",
+    "password": "Pass1234@"
+  },
+  {
+    "username": "dwarika",
+    "phone": "9998887777",
+    "password": "Dwarika123@"
+  },
+  {
+    "username": "dwrka_04",
+    "emailOrPhone": "mehradwarika@gmail.com",
+    "password": "Dwarika1234@",
+    "createdAt": "2026-02-26T15:16:15.109Z"
+  },
+  {
+    "username": "jiya",
+    "emailOrPhone": "vishaliaggarwal4@gmail.com",
+    "password": "Jiya@123",
+    "createdAt": "2026-02-26T15:24:55.239Z"
+  },
+  {
+    "username": "Jiya Dhiman",
+    "emailOrPhone": "jdhiman2005@gmail.com",
+    "password": "Vansh@2009",
+    "createdAt": "2026-03-09T14:51:40.935Z"
+  }
+]

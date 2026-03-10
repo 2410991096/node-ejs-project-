@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeLearn | Learn to Code</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/home.css" />
+</head>
+<body>
+
+ <nav class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">&lt;/&gt;<span>CodeLearn</span></div>
+
+  <!-- Main Menu -->
+  <ul class="menu">
+    <li><a href="/html/home1.html">Home</a></li>
+    <li><a href="/html/course.html">Courses</a></li>
+    <li class="active"><a href="/html/tut.html">Tutorials</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li><a href="/html/notes.html">Notes</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+
+  </ul>
+
+  <!-- Right Section -->
+  <div class="right">
+    <button class="merch">Merchandise</button>
+
+    <div class="search">
+      <!-- provide an id for easier selection in scripts -->
+      <input id="search-input" type="text" placeholder="Search...">
+      <span>⌘K</span>
+    </div>
+
+    <button class="login">Login</button>
+    <button class="signup">Signup</button>
+    <div class="theme">🌙</div>
+  </div>
+
+</nav>
+
+<!-- SUB NAVBAR -->
+<div class="subnav">
+
+  <!-- START LEARNING -->
+  <div class="learn-wrapper">
+    <span>Start Learning ▾</span>
+
+    <div class="learn-panel">
+      <div class="learn-box">
+        <h2>CodeWithHarry</h2>
+        <p>Learn and explore programming with easy-to-follow tutorials and resources.</p>
+
+        <div class="learn-links">
+          <div> <a href="/html/blog.html">Blogs</a></div>
+          <div><a href="/html/notes.html">Notes</a></div>
+          <div><a href="/html/courses.html">Courses</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TUTORIALS -->
+  <div class="tutorials-wrapper">
+    <span class="active">Tutorials ▾</span>
+
+    <div class="tutorials-panel">
+      <div class="tutorials-grid">
+        <div>React Tutorial</div>
+        <div>PHP Tutorial</div>
+        <div>C++ Tutorial</div>
+
+        <div>Java Tutorial</div>
+        <div>C Tutorial</div>
+        <div>Python Tutorial</div>
+
+        <div>JavaScript Tutorial</div>
+        <div>CSS Tutorial</div>
+        <div>HTML Tutorial</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="\images\abstract-blue-network-connections-and-binary-code-background-technology-and-data-concept-photo.jpg" alt="Coding background" />
+    <div class="hero-content">
+      <div class="badge" style="color:white">Learn coding the right way</div>
+      <h1 style="color:white">Welcome to CodeLearn</h1>
+      <div class="welcome">
+  <span id="typed"></span>
+</div>
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script> -->
+<script>
+  var typed = new Typed("#typed", {
+    strings: ["Learn C++", "Learn Python", "Learn Java", "Learn Data Science", "Learn Web Development", "Learn DSA"],
+    typeSpeed: 60,
+    backSpeed: 40,
+    backDelay: 1500,
+    loop: true, 
+  });
+</script>
+
+      <div class="typing" id="typing"></div>
+      <p style="font-size:20px; color:white">Confused about which course to take? We've got you covered! Browse courses and discover the best option for you.CodeLearn is my effort to teach the basics and those coding techniques in a short time that took me years to master.</p>
+      <div class="hero-buttons">
+        <a href="/html/course.html"><button class="btn-light">Explore Courses</button></a>
+        <button class="btn-dark">Read Articles</button>
+      </div>
+    </div>
+  </section>
+<br><br><br>
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stats-box">
+      <div><h3>100+</h3><span>Courses</span></div>
+      <div><h3>500K+</h3><span>Students</span></div>
+      <div><h3>5.0</h3><span>Rating</span></div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Code Smarter with Real‑World Practice</h2>
+    <p class="subtitle">Engage in practical exercises that reflect real‑world scenarios.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="\images\2.webp" alt="Web Development" />
+        <div class="card-body">
+          <h3 style="font-size:25px;">Web Development</h3>
+          <p style="font-size:17px;">Build responsive websites using HTML, CSS, JS & frameworks.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="\images\3.webp" alt="AI & Data Science" />
+        <div class="card-body">
+          <h3 style="font-size:25px;">Data Science & AI</h3>
+          <p style="font-size:17px;">Master Python, ML, and AI with hands-on projects.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="\images\4.webp" alt="DSA" />
+        <div class="card-body">
+          <h3 style="font-size:25px;">DSA & Interview Prep</h3>
+          <p style="font-size:17px;">Crack interviews at top tech companies.</p>
+        </div>
+      </div>
+    </div>
+    <!-- feedback when search yields no visible cards -->
+    <div id="search-feedback" style="display:none; text-align:center; margin-top:20px; font-size:18px;">
+      No matching courses.
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="achievements">
+    <h2 style="font-size:50px; margin:4px; color:white">Empowering Aspiring Developers</h2>
+    <div class="achieve-grid" style="margin:50px;">
+      <div><h3 style="font-size:35px; color:white">6 months</h3><span>to land first developer job </span></div>
+      <div><h3 style="font-size:35px; color:white">7,000,000+</h3><span>students trained</span></div>
+      <div><h3 style="font-size:35px; color:white">1 Billion+</h3><span>views and counting</span></div>
+    </div>
+  </section>
+
+  <!-- Companies -->
+  <section class="companies">
+    <h2 style="font-size:35px;">Helped students achieve their dream job at</h2>
+    <div class="company-logos">
+      <span>Amazon</span><span>Google</span><span>Microsoft</span><span>PayPal</span><span>IBM</span><span>Deloitte</span>
+    </div>
+  </section>
+
+  <!-- Enrolled Courses -->
+  <section class="enrolled-courses">
+    <h2 style="font-size:35px;">My Enrolled Courses</h2>
+    <div id="enrolledCoursesGrid" class="enrolled-grid">
+      <!-- Enrolled courses will be displayed here -->
+    </div>
+    <div id="noEnrolledCourses" class="no-enrolled">
+      <p>No courses enrolled yet. <a href="/html/course.html">Browse courses</a> to get started!</p>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h2 style="font-size:50px;">Start Your Coding Journey</h2>
+    <p style="font-size:20px;">Learn step‑by‑step with India's most loved mentor.</p>
+    <a href="/html/login.html"><button class="btn-light">Start Now <span class="arrow">→</span></button></a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Main -->
+    <div class="footer-col">
+      <h3>Main</h3>
+      <a href="/html/home1.html">Home</a>
+      <a href="/html/contact.html">Contact</a>
+      <a href="#">Work With Us</a>
+      <a href="#">My Gear</a>
+    </div>
+
+    <!-- Learn -->
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="/html/courses.html">Courses</a>
+      <a href="/html/tutorials.html">Tutorials</a>
+      <a href="/html/notes.html">Notes</a>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Refund</a>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-col">
+      <h3>Social</h3>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter (X)</a>
+      <a href="https://www.youtube.com/?gl=IN">YouTube</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <!-- Bottom message -->
+  <div class="footer-bottom">
+    Made with ❤️ and ☕ in India
+  </div>
+</footer>
+
+  <script src="/js/home1.js"></script>
+  <script src="/js/common.js"></script>
+</body>
+</html>

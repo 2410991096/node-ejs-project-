@@ -1,0 +1,382 @@
+:root {
+  --bg: #050b18;
+  --panel: #0b1226;
+  --border: #ffffff1a;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #2563eb;
+}
+
+/* light theme overrides */
+:root.light {
+  --bg: #ffffff;
+  --panel: #f3f4f6;
+  --border: #d1d5db;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #3b82f6;
+}
+
+:root{
+  --navbar-height: 64px;
+  --subnav-height: 64px;
+}
+
+
+
+
+body {
+  background: var(--bg);
+  color: var(--text);
+
+  font-family:'Poppins',sans-serif;
+ 
+}
+
+/* Navbar (same as other pages) */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  background: var(--panel);
+  padding:14px 26px;
+  display:flex;
+  align-items:center;
+  gap:28px;
+  flex-wrap:wrap;          /* allow items to wrap on narrow screens */
+  color: var(--text);
+  z-index:1000;
+}
+
+/* LOGO */
+.logo{
+  font-size:22px;
+  font-weight:700;
+  color: var(--accent);
+}
+.logo span{
+  color: var(--text);
+  margin-left:6px;
+}
+
+/* MENU */
+.menu{
+  display:flex;
+  gap:24px;
+  list-style:none;
+}
+.menu li a{
+  color:var(--muted);
+  text-decoration:none;
+  cursor:pointer;
+}
+.menu li:hover{
+  color: var(--text);
+}
+.menu .active{
+  color: var(--text);
+  font-weight:600;
+}
+
+/* RIGHT SECTION */
+.right{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;          /* allows theme button to break into view */
+}
+
+/* BUTTONS */
+.merch{
+  background:transparent;
+  border:1px solid var(--border);
+  color: var(--text);
+  padding:8px 16px;
+  border-radius:999px;
+}
+.login{
+  background:transparent;
+  border:1px solid var(--border);
+  color: var(--text);
+  padding:6px 14px;
+  border-radius:6px;
+  cursor: pointer;
+}
+.signup{
+  background: var(--accent);
+  border:none;
+  color:#fff;
+  padding:6px 14px;
+  border-radius:6px;
+  cursor: pointer;
+}
+.theme{
+  border:1px solid var(--border);
+  padding:6px 8px;
+  border-radius:6px;
+  color: var(--text);
+  margin-right: 47px;
+}
+
+/* SEARCH */
+.search{
+  display:flex;
+  align-items:center;
+  background: var(--panel);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:6px 10px;
+  gap:8px;
+}
+.search input{
+  background:transparent;
+  border:none;
+  color: var(--text);
+  outline:none;
+  width:140px;
+}
+.search span{
+  color: var(--muted);
+  font-size:12px;
+}
+
+/* ================= SUB NAV ================= */
+.subnav{
+  position:fixed;
+  margin-top:65px; /* push below fixed navbar */
+  display:flex;
+  gap:26px;
+  width:100%;
+  padding:10px 26px 14px;
+  background: var(--panel);
+  color: var(--text);
+  z-index:900;
+}
+
+.subnav span{
+  padding:6px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.subnav span:hover{
+  color:#fff;
+}
+.subnav .active{
+  background: var(--border);
+  color: var(--text);
+}
+.menu li a:hover{
+  color: var(--text);
+}
+.theme{cursor:pointer;
+}
+/* ================= DROPDOWNS ================= */
+.learn-wrapper,
+.tutorials-wrapper{
+  position:relative;
+}
+
+.learn-panel,
+.tutorials-panel{
+  position:absolute;
+  top:40px;
+  left:0;
+  background: var(--panel);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:24px;
+  display:none;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+  z-index:2000;
+}
+
+.learn-panel{
+  width:420px;
+}
+
+.tutorials-panel{
+  width:520px;
+}
+
+.learn-wrapper:hover .learn-panel,
+.learn-wrapper.open .learn-panel{
+  display:block;
+}
+
+.tutorials-wrapper:hover .tutorials-panel,
+.tutorials-wrapper.open .tutorials-panel{
+  display:block;
+}
+
+/* LEARN PANEL CONTENT */
+.learn-box h2{
+  margin-bottom:8px;
+  color: var(--text);
+}
+.learn-box p{
+  color: var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+.learn-links{
+  display:flex;
+  gap:14px;
+}
+.learn-links div{
+  flex:1;
+  background: var(--panel);
+  padding:14px;
+  border-radius:10px;
+  text-align:center;
+  color: var(--text);
+}
+.learn-links div a{
+  color: var(--accent);
+  text-decoration:none;
+  font-weight:500;
+}
+/* TUTORIAL GRID */
+.tutorials-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.tutorials-grid div{
+  background:#111827;
+  padding:26px 10px;
+  border-radius:10px;
+  text-align:center;
+  color:#e5e7eb;
+  font-size:15px;
+}
+.tutorials-grid div:hover{
+  background: #1f2937;
+}
+/* Notes Section */
+.notes {
+  padding: 120px 20px 60px; /* extra top padding because navbar is fixed */
+  text-align: center;
+}
+
+.notes h1 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+.notes .notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  justify-content: center;
+}
+
+.notes .notes-grid .note-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  height: 300px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+}
+
+.note-card img {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.note-card h3 {
+  margin-bottom: 6px;
+}
+
+.note-card p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.download-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.download-btn:hover {
+  background: #1e4ed8; /* this color is a slightly darker accent, leave as is or convert to var(--accent-dark) if added */
+}
+
+.footer {
+      background: var(--panel);
+      padding: 60px 80px 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 60px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-col h3 {
+      color: var(--text);
+      margin-bottom: 18px;
+      font-size: 18px;
+    }
+
+    .footer-col a {
+      display: block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 12px;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: var(--text);
+    }
+
+    /* Bottom message */
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      padding: 16px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 1000px) {
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    /* small-screen adjustments for navbar items */
+    @media (max-width: 768px) {
+      .menu { gap: 12px; }
+      .right { gap: 8px; }
+      .search { display: none; }
+    }

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup | CodeLearn</title>
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar (copied from home1.html) -->
+ <nav class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">&lt;/&gt;<span>CodeLearn</span></div>
+
+  <!-- Main Menu -->
+  <ul class="menu">
+    <li><a href="/">Home</a></li>
+    <li><a href="/courses">Courses</a></li>
+    <li><a href="/tutorials">Tutorials</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/notes">Notes</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+
+  <!-- Right Section -->
+  <div class="right">
+    <button class="merch">Merchandise</button>
+
+    <div class="search">
+      <input placeholder="Search...">
+      <span>⌘K</span>
+    </div>
+
+    <button class="login">Login</button>
+    <button class="signup">Signup</button>
+    <div class="theme">🌙</div>
+  </div>
+
+</nav>
+
+<!-- SUB NAVBAR -->
+<div class="subnav">
+
+  <!-- START LEARNING -->
+  <div class="learn-wrapper">
+    <span>Start Learning ▾</span>
+
+    <div class="learn-panel">
+      <div class="learn-box">
+        <h2>CodeWithHarry</h2>
+        <p>Learn and explore programming with easy-to-follow tutorials and resources.</p>
+
+        <div class="learn-links">
+          <div> <a href="/blog">Blogs</a></div>
+          <div><a href="/notes">Notes</a></div>
+          <div><a href="/courses">Courses</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TUTORIALS -->
+  <div class="tutorials-wrapper">
+    <span class="active">Tutorials ▾</span>
+
+    <div class="tutorials-panel">
+      <div class="tutorials-grid">
+        <div>React Tutorial</div>
+        <div>PHP Tutorial</div>
+        <div>C++ Tutorial</div>
+
+        <div>Java Tutorial</div>
+        <div>C Tutorial</div>
+        <div>Python Tutorial</div>
+
+        <div>JavaScript Tutorial</div>
+        <div>CSS Tutorial</div>
+        <div>HTML Tutorial</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ================= SIGNUP SECTION ================= -->
+<section class="login-section">
+  <div class="login-card">
+
+    <div class="login-left">
+      <h2>Welcome!</h2>
+      <p class="subtitle">Create your account</p>
+
+      <form class="login-form" id="signupForm" method="POST">
+
+        <div class="input-group">
+          <label>Username</label>
+          <input type="text"
+                 name="username"
+                 placeholder="Choose a unique username"
+                 minlength="3"
+                 required>
+        </div>
+
+        <div class="input-group">
+          <label>Email or Phone Number</label>
+          <input type="text" 
+                 name="emailOrPhone"
+                 placeholder="Enter email or phone number"
+                 pattern="(^[^\s@]+@[^\s@]+\.[^\s@]+$)|(^[0-9]{10}$)"
+                 required>
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" 
+                 name="password"
+                 placeholder="Create a strong password"
+                 minlength="6"
+                 required>
+        </div>
+
+        <button type="submit" class="login-btn">
+          Create Account
+        </button>
+      </form>
+
+      <p class="terms">
+        Already have an account?
+        <a href="/login">Login</a>
+      </p>
+
+      <p class="terms small">
+        By signing up, you agree to our
+        <a href="#">Terms</a> and
+        <a href="#">Privacy Policy</a>.
+      </p>
+    </div>
+
+    <div class="login-right">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Coding">
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Footer (copied from home1.html) -->
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Main -->
+    <div class="footer-col">
+      <h3>Main</h3>
+      <a href="#">Home</a>
+      <a href="#">Contact</a>
+      <a href="#">Work With Us</a>
+      <a href="#">My Gear</a>
+    </div>
+
+    <!-- Learn -->
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="#">Courses</a>
+      <a href="#">Tutorials</a>
+      <a href="#">Notes</a>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Refund</a>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-col">
+      <h3>Social</h3>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter (X)</a>
+      <a href="https://www.youtube.com/?gl=IN">YouTube</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <!-- Bottom message -->
+  <div class="footer-bottom">
+    Made with ❤️ and ☕ in India
+  </div>
+</footer>
+
+  <script src="../js/signup.js"></script>
+  <script src="../js/common.js"></script>
+</body>
+</html>

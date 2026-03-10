@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | CodeLearn</title>
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+ <nav class="navbar">
+
+  <div class="logo">&lt;/&gt;<span>CodeLearn</span></div>
+
+  <ul class="menu">
+    <li><a href="/">Home</a></li>
+    <li><a href="/courses">Courses</a></li>
+    <li><a href="/tutorials">Tutorials</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/notes">Notes</a></li>
+    <li><a href="/contact">Contact</a></li>
+   
+  </ul>
+
+  <div class="right">
+    <button class="merch">Merchandise</button>
+
+    <div class="search">
+      <input placeholder="Search...">
+      <span>⌘K</span>
+    </div>
+
+    <button class="login">Login</button>
+    <button class="signup">Signup</button>
+
+    <!-- THEME TOGGLE -->
+    <div class="theme">🌙</div>
+  </div>
+</nav>
+
+<!-- SUB NAVBAR -->
+<div class="subnav">
+  <div class="learn-wrapper">
+    <span>Start Learning ▾</span>
+    <div class="learn-panel">
+      <div class="learn-box">
+        <h2>CodeWithHarry</h2>
+        <p>Learn and explore programming with easy-to-follow tutorials and resources.</p>
+        <div class="learn-links">
+          <div><a href="/html/blog.html">Blogs</a></div>
+          <div><a href="/html/notes.html">Notes</a></div>
+          <div><a href="/html/courses.html">Courses</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tutorials-wrapper">
+    <span class="active">Tutorials ▾</span>
+    <div class="tutorials-panel">
+      <div class="tutorials-grid">
+        <div>React Tutorial</div>
+        <div>PHP Tutorial</div>
+        <div>C++ Tutorial</div>
+        <div>Java Tutorial</div>
+        <div>C Tutorial</div>
+        <div>Python Tutorial</div>
+        <div>JavaScript Tutorial</div>
+        <div>CSS Tutorial</div>
+        <div>HTML Tutorial</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="login-section">
+  <div class="login-card">
+    <div class="login-left">
+      <h2>Welcome to CodeLearn</h2>
+      <p class="subtitle">Login to your account</p>
+
+      <form class="login-form" id="loginForm" method="POST" action="/login">
+        <div class="input-group">
+          <label>Username</label>
+          <input type="text" name="username" placeholder="Enter your username" required>
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="login-btn">Login</button>
+      </form>
+
+      <p class="terms">
+        Don't have an account?
+        <a href="../html/signup.html">Create One</a>
+      </p>
+    </div>
+
+    <div class="login-right">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Coding">
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Main</h3>
+      <a href="#">Home</a>
+      <a href="#">Contact</a>
+      <a href="#">Work With Us</a>
+      <a href="#">My Gear</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="#">Courses</a>
+      <a href="#">Tutorials</a>
+      <a href="#">Notes</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Refund</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Social</h3>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter (X)</a>
+      <a href="https://www.youtube.com/?gl=IN">YouTube</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    Made with ❤️ and ☕ in India
+  </div>
+</footer>
+
+<script src="../js/login.js"></script>
+<script src="../js/home1.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+/* ===== THEME VARIABLES ===== */
+:root {
+  --bg: #050b18;
+  --card: #0b1226;
+  --border: #1f2937;
+  --text: #e5e7eb;
+  --subtext: #9ca3af;
+  --input-bg: #111827;
+  --primary: #2563eb;
+}
+
+:root.light {
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --text: #111827;
+  --subtext: #4b5563;
+  --input-bg: #f9fafb;
+  --primary: #2563eb;
+}
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+/* ===== nav search ===== */
+.nav-actions .search {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: var(--text);
+  width: 140px;
+  transition: color 0.3s, border 0.3s, background 0.3s;
+}
+.nav-actions .search::placeholder {
+  color: var(--muted);
+}
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--primary);
+  transition: color 0.3s;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--subtext);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-links li:hover a {
+  color: var(--text);
+}
+
+.nav-buttons button {
+  padding: 8px 16px;
+  margin-left: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  transition: color 0.3s, border 0.3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+/* ===== Login Section ===== */
+.login-section {
+  display: flex;
+  justify-content: center;
+  padding: 180px 20px;
+}
+
+.login-card {
+  display: flex;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  width: 900px;
+  max-width: 95%;
+  transition: 0.3s;
+}
+
+/* ===== Left ===== */
+.login-left {
+  flex: 1;
+  padding: 40px;
+}
+
+.login-left h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--subtext);
+  margin-bottom: 30px;
+}
+
+/* ===== Login Form ===== */
+.login-form {
+  margin-top: 20px;
+}
+
+.input-group {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: var(--subtext);
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--text);
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: var(--primary);
+  background: var(--card);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.terms {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--subtext);
+}
+
+.terms a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+/* ===== Right ===== */
+.login-right {
+  flex: 1;
+}
+
+.login-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 80px;
+  padding: 60px;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-col h3 {
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: var(--subtext);
+  margin-bottom: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: var(--text);
+}
+
+.footer-bottom {
+  text-align: center;
+  color: var(--subtext);
+  font-size: 14px;
+}

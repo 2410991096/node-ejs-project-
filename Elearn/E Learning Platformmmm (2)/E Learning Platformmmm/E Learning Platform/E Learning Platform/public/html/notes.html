@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes | CodeLearn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/notes.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">&lt;/&gt;<span>CodeLearn</span></div>
+
+  <!-- Main Menu -->
+  <ul class="menu">
+    <li><a href="/html/home1.html">Home</a></li>
+    <li><a href="/html/course.html">Courses</a></li>
+    <li><a href="/html/tut.html">Tutorials</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li class="active"><a href="/html/notes.html">Notes</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+
+  </ul>
+
+  <!-- Right Section -->
+  <div class="right">
+    <button class="merch">Merchandise</button>
+
+    <div class="search">
+      <!-- give input an id for scripting clarity -->
+      <input id="notes-search-input" type="text" placeholder="Search...">
+      <span>⌘K</span>
+    </div>
+
+    <button class="login">Login</button>
+    <button class="signup">Signup</button>
+    <div class="theme">🌙</div>
+  </div>
+
+</nav>
+
+<!-- SUB NAVBAR -->
+<div class="subnav">
+
+  <!-- START LEARNING -->
+  <div class="learn-wrapper">
+    <span>Start Learning ▾</span>
+
+    <div class="learn-panel">
+      <div class="learn-box">
+        <h2>CodeWithHarry</h2>
+        <p>Learn and explore programming with easy-to-follow tutorials and resources.</p>
+
+        <div class="learn-links">
+          <div> <a href="/html/blog.html">Blogs</a></div>
+          <div><a href="/html/notes.html">Notes</a></div>
+          <div><a href="/html/courses.html">Courses</a></div>
+        </div>
+      </div>
+    </div>
+ </div>
+  <div class="tutorials-wrapper">
+    <span class="active">Tutorials ▾</span>
+
+    <div class="tutorials-panel">
+      <div class="tutorials-grid">
+        <div>React Tutorial</div>
+        <div>PHP Tutorial</div>
+        <div>C++ Tutorial</div>
+
+        <div>Java Tutorial</div>
+        <div>C Tutorial</div>
+        <div>Python Tutorial</div>
+
+        <div>JavaScript Tutorial</div>
+        <div>CSS Tutorial</div>
+        <div>HTML Tutorial</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</div>
+  <!-- NOTES SECTION -->
+  <section class="notes">
+    <h1>Download Handbooks</h1>
+    <div class="notes-grid">
+      <div class="note-card">
+        <img src="../images/python.webp" alt="Python" />
+        <h3>Python Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/c.webp" alt="C" />
+        <h3>C Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/html.webp" alt="HTML" />
+        <h3>HTML Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/sql.svg" alt="SQL" />
+        <h3>SQL Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/mongodb.png" alt="MongoDB" />
+        <h3>MongoDB Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/js.webp" alt="JavaScript" />
+        <h3>JavaScript Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/css.webp" alt="CSS" />
+        <h3>CSS Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/android.webp" alt="Android" />
+        <h3>Android Handbook</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/dsa.webp" alt="DSA" />
+        <h3>DSA Notes</h3>
+        <p>Download Handbook Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+
+      <div class="note-card">
+        <img src="../images/mysql.webp" alt="MySQL" />
+        <h3>MySQL Cheatsheet</h3>
+        <p>Download Cheatsheet Here</p>
+        <button class="download-btn" data-file="../pdf/OOP-NOTES-final.pdf">Download</button>
+      </div>
+    </div>
+    <!-- feedback when search yields no results -->
+    <div id="search-feedback" style="display:none; text-align:center; margin-top:20px; font-size:18px;">
+      No matching handbooks found.
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Main -->
+    <div class="footer-col">
+      <h3>Main</h3>
+      <a href="/html/home1.html">Home</a>
+      <a href="/html/contact.html">Contact</a>
+      <a href="#">Work With Us</a>
+      <a href="#">My Gear</a>
+    </div>
+
+    <!-- Learn -->
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="/html/courses.html">Courses</a>
+      <a href="/html/tutorials.html">Tutorials</a>
+      <a href="/html/notes.html">Notes</a>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Refund</a>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-col">
+      <h3>Social</h3>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://x.com/">Twitter (X)</a>
+      <a href="https://www.youtube.com/?gl=IN">YouTube</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <!-- Bottom message -->
+  <div class="footer-bottom">
+    Made with ❤️ and ☕ in India
+  </div>
+</footer>
+
+  <script src="../js/notes.js"></script>
+  <script src="/js/common.js"></script>
+</body>
+</html>
